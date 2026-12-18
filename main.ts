@@ -7,5 +7,5 @@ const here = dirname(fileURLToPath(import.meta.url));
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? ".";
 mkdirSync(outDir, { recursive: true });
 copyFileSync(join(here, "entry.png"), join(outDir, "entry.png"));
-const bakerNote = "flour on its cheeks, pride in its eyes, loaf held high";
+const bakerNote = "loaf overhead, one foot slipping in flour, oven still glowing";
 console.log(`entry.png written: 1024x1024 robot bread portrait (${bakerNote})`);
